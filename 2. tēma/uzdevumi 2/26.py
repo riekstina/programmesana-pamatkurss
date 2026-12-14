@@ -20,3 +20,4 @@ atlikums = pamata_punkti % 10
 # Izvade
 print(f"{vards} duelī iegūst {punkti:.1f} punktus!")
 print(f"Zvaigznes: {zvaigznes}, pāri palikuši {atlikums} pamata punkti.")
+
