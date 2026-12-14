@@ -17,4 +17,5 @@
 Palaišana: `python uzdevumi/26.py`
 Formula: punkti = spēks ** 2 * veiksme; viena zvaigzne par katriem 10 pamata punktiem.
 Darba vieta: Mans personīgais dators
+
 ## Piezīmes
